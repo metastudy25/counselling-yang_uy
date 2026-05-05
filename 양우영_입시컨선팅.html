@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>양우영 학생 입시 컨설팅 진단 리포트</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700;900&display=swap');
+
+        :root {
+            --primary-color: #1a3a5f;
+            --accent-color: #e67e22;
+            --highlight-color: #c0392b;
+            --bg-light: #f8f9fa;
+            --border-color: #dee2e6;
+        }
+
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #e9ecef;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header-top {
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #222;
+            margin: 0;
+            font-weight: 900;
+        }
+
+        .student-name {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        /* 심층 진단 섹션 */
+        .section-title {
+            display: inline-block;
+            background: var(--primary-color);
+            color: #fff;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .diagnosis-card {
+            border: 1px solid var(--border-color);
+            border-left: 5px solid var(--primary-color);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 0 10px 10px 0;
+            background: var(--bg-light);
+        }
+
+        .diagnosis-card h3 {
+            margin-top: 0;
+            font-size: 18px;
+            color: var(--primary-color);
+        }
+
+        .advice-box {
+            background: #fff;
+            border: 1px dashed var(--primary-color);
+            padding: 15px;
+            margin-top: 10px;
+            font-size: 0.95rem;
+        }
+
+        .advice-tag {
+            font-weight: 900;
+            color: var(--highlight-color);
+            margin-right: 5px;
+        }
+
+        /* 팩트폭력 요약 */
+        .summary-banner {
+            background: linear-gradient(135deg, #2c3e50, #000);
+            color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            margin: 40px 0;
+            text-align: center;
+            position: relative;
+        }
+
+        .summary-banner::before {
+            content: '🔥';
+            font-size: 30px;
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .summary-text {
+            font-size: 18px;
+            line-height: 1.8;
+            font-weight: 500;
+        }
+
+        .summary-text strong {
+            color: #f1c40f;
+            font-size: 1.1em;
+        }
+
+        /* 과목별 솔루션 */
+        .subject-grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .subject-item {
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .subject-header {
+            background: var(--primary-color);
+            color: #fff;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            font-weight: 700;
+        }
+
+        .subject-body {
+            padding: 20px;
+        }
+
+        .lecture-info {
+            background: #f0f4f8;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+
+        .lecture-name {
+            font-weight: 700;
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .training-method {
+            border-top: 2px solid var(--accent-color);
+            padding-top: 15px;
+        }
+
+        .training-title {
+            color: var(--accent-color);
+            font-weight: 900;
+            font-size: 15px;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        /* 최종 코멘트 */
+        footer {
+            margin-top: 50px;
+            padding: 30px;
+            background: var(--bg-light);
+            border-top: 5px solid var(--primary-color);
+            text-align: center;
+        }
+
+        .final-comment {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #222;
+        }
+
+        .highlight-blue {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        .instructor-info {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .step-badge {
+            background: #eee;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="header-top">MISA EDEN ACADEMY | ENTRANCE CONSULTING</div>
+        <h1><span class="student-name">양우영</span> 학생을 위한 입시 전문가 심층 솔루션</h1>
+    </header>
+
+    <div class="section-title">💡 입시 전문가의 심층 진단 및 맞춤 조언</div>
+
+    <div class="diagnosis-card">
+        <h3>1. "공부를 해도 성적이 안 나온다"</h3>
+        <div>➔ 무기력증 탈피와 '출력(Output) 중심' 학습으로의 전환</div>
+        <p style="font-size: 0.9rem; color: #666;">노력 대비 성과가 나오지 않는 전형적인 병목 상태입니다. 잘못된 방법으로 '공부하는 척'을 하고 있을 확률이 높습니다.</p>
+        <div class="advice-box">
+            <span class="advice-tag">전문가 조언:</span> 
+            인강을 듣고 고개를 끄덕이는 '가짜 공부(Input)'에서 벗어나십시오. <strong>백지 복습</strong>이나 <strong>설명하기</strong> 같은 '출력(Output) 위주의 훈련'으로 전면 수정해야 합니다. "나도 하면 된다"는 효능감 회복이 최우선입니다.
+        </div>
+    </div>
+
+    <div class="diagnosis-card">
+        <h3>2. "시험 볼 때마다 과도한 긴장"</h3>
+        <div>➔ 실전 시뮬레이션 절대량 부족</div>
+        <p style="font-size: 0.9rem; color: #666;">'준비한 만큼 못 보면 어쩌지'라는 압박감은 평소 학습 환경이 너무 느슨하기 때문입니다.</p>
+        <div class="advice-box">
+            <span class="advice-tag">전문가 조언:</span> 
+            자습할 때도 <strong>스마트폰 타이머</strong>를 켜두십시오. '수학 1문제 3분', '영어 1지문 1분 30초' 등 인위적 스트레스(타임어택)를 부여하여 일상 자체를 시험장처럼 조성해야 긴장감에 무뎌집니다.
+        </div>
+    </div>
+
+    <div class="diagnosis-card">
+        <h3>3. "시간 안배 할 줄을 모른다"</h3>
+        <div>➔ '버리는 연습'과 '시험 운용 매뉴얼' 부재</div>
+        <p style="font-size: 0.9rem; color: #666;">미사고 고3 시험은 타임어택이 필연적입니다. 모든 문제를 순서대로 풀어야 한다는 강박을 버려야 합니다.</p>
+        <div class="advice-box">
+            <span class="advice-tag">전문가 조언:</span> 
+            시험은 만점을 받는 대회가 아니라 <strong>'아는 걸 다 맞추고 나오는 게임'</strong>입니다.<br>
+            <span class="step-badge">1단계</span> 막힘 없는 문제부터 골라 1회독 완수<br>
+            <span class="step-badge">2단계</span> 1분 이상 막히면 별표 치고 과감히 <strong>'버리는 훈련'</strong><br>
+            <span class="step-badge">3단계</span> 남은 시간 별표 문제 재고민
+        </div>
+    </div>
+
+    <div class="summary-banner">
+        <div class="summary-text">
+            "승우 학생은 공부를 안 하는 게 아닙니다. 방법을 몰라 헛발질하며 지쳐가고 있을 뿐입니다.<br>
+            지금 필요한 것은 강의가 아니라, 잘못된 습관을 고쳐줄<br>
+            <strong>'철저한 메타인지 관리와 실전 모의고사 훈련 시스템'</strong>입니다."
+        </div>
+    </div>
+
+    <div class="section-title">🎯 과목별 인강 커리큘럼 및 실전 학습법</div>
+
+    <div class="subject-grid">
+        <div class="subject-item">
+            <div class="subject-header">📖 [국어] '글씨'가 아닌 '구조'를 읽는 시간 단축</div>
+            <div class="subject-body">
+                <div class="lecture-info">
+                    <span class="lecture-name">추천: 메가스터디 강민철 ｜ 대성마이맥 김상훈</span>
+                    평가원이 요구하는 논리적 구조에 맞춰 빠르고 정확하게 핵심을 뚫어내는 '구조 독해'의 명쾌한 틀을 제공합니다.
+                </div>
+                <div class="training-method">
+                    <span class="training-title">전문가 맞춤 학습법 (출력 훈련)</span>
+                    강의 후 빈 종이에 지문의 논리 전개 방식(비교·대조, 문제·해결 등)을 스스로 <strong>도식화</strong>해 보십시오. 이 훈련이 시험장에서 글이 튕겨 나가는 것을 막아줍니다.
+                </div>
+            </div>
+        </div>
+
+        <div class="subject-item">
+            <div class="subject-header">📐 [수학] '버리는 연습'과 4점 문항 징검다리</div>
+            <div class="subject-body">
+                <div class="lecture-info">
+                    <span class="lecture-name">추천: 이투스/EBSi 정승제 『담금질』 또는 『수능 기출의 미래』</span>
+                    개념을 스스로 설명할 수 있을 정도의 완벽한 이해를 강조합니다. 수능장에서 어떻게든 풀어내는 '실전적 힘'을 길러줍니다.
+                </div>
+                <div class="training-method">
+                    <span class="training-title">전문가 맞춤 학습법 (타임어택 훈련)</span>
+                    평소 <strong>'1분 이상 막히면 별표 치고 넘어가기'</strong>를 기계적으로 반복하십시오. 이 매뉴얼이 몸에 익어야 실전 뇌정지를 방지할 수 있습니다.
+                </div>
+            </div>
+        </div>
+
+        <div class="subject-item">
+            <div class="subject-header">🔤 [영어] 낯선 지문 뇌정지 방지 및 구문 체화</div>
+            <div class="subject-body">
+                <div class="lecture-info">
+                    <span class="lecture-name">추천1: 주혜연 『해석공식』 ｜ 추천2: 김기철 『기본 영문법』</span>
+                    복잡한 문장 구조를 한눈에 보게 만드는 도구적 영문법과 구문 분석을 통해 직독직해 속도를 극적으로 향상시킵니다.
+                </div>
+                <div class="training-method">
+                    <span class="training-title">전문가 맞춤 학습법 (어휘 확장)</span>
+                    미사고 내신 변형에 대비해 단어의 뜻 하나만 외우지 말고, <strong>동의어·반의어·품사 변형</strong>을 한 덩어리로 묶어서 암기하는 습관을 들이십시오.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="final-comment">
+            "결국 상위권 도약의 핵심 비결은 화려한 강의가 아니라,<br>
+            <span class="highlight-blue">배운 것을 스스로 적용해 보는 압도적인 '순공(순수 자습) 시간'</span>입니다."
+        </div>
+        <div class="instructor-info">
+            <strong>미사이든학원 원장 황붕주</strong> (강남구청 인강강사 / 입시컨설턴트)<br>
+            이든관리형학습센터 | 엠베스트SE 미사이든학원
+        </div>
+    </footer>
+</div>
+
+</body>
+</html>
